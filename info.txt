@@ -1,0 +1,8 @@
+Popular Encoders:
+1. all-MimiLM-L6-v2 (open source)
+2. OpenAI text embedding
+
+AI Leaderboards:
+1. artificialanalysis.ai
+2. scale.com
+3. livebench.ai
